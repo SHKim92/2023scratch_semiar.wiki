@@ -1,3 +1,4 @@
+📌 About Me : https://sites.google.com/view/soahgwak/project
 
 1) 23-09-16 발표 슬라이드 : https://tinyurl.com/ymzjthwz 
 
