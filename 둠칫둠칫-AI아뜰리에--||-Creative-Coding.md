@@ -6,7 +6,7 @@
 * 스크래치 컨퍼런스 핸즈온 워크숍 슬라이드[t.ly/PEWaZ](http://t.ly/PEWaZ)
 * About Doomchit :  https://bit.ly/about-Doomchit 
 * (Worksheet)Make Body Sign : https://bit.ly/worksheet-BodySign 
-* (Worksheet)Make Body Sign : https://bit.ly/Talchum-Mirroring 
+* (Worksheet)Talchum : https://bit.ly/Talchum-Mirroring 
 * Share Ideas : https://bit.ly/AiLetsPlay
 
 3)크리에이티브 코딩 원문자료 : Shunsuke Takawo
