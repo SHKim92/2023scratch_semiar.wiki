@@ -96,27 +96,24 @@ A Rede Brasileira de Aprendizagem Criativa (RBAC) é um movimento de educadores,
 https://aprendizagemcriativa.org/mural
 
 ## 다양한 흐름
-- 한문장 애니  https://docs.google.com/presentation/u/0/
-
-  https://sites.bc.edu/codingasanotherlanguage/curricula/scratchjr-curricula/2nd-grade-scratchjr/#L10
-- 미로보드 사용 https://miro.com/app/board/uXjVM4118Gc=/
+1. 한문장 애니  https://sites.bc.edu/codingasanotherlanguage/curricula/scratchjr-curricula/2nd-grade-scratchjr/#L10
+2. 미로보드 사용 https://miro.com/app/board/uXjVM4118Gc=/
  
--마빗 프로젝트 https://docs.google.com/presentation/d/1jVuWK5jx7pMkQfKqAOpLavugSYusWdROZDJBIo3p4PE/edit#slide=id.g254b4b6a772_0_193
+3. 마빗 프로젝트 https://docs.google.com/presentation/d/1jVuWK5jx7pMkQfKqAOpLavugSYusWdROZDJBIo3p4PE/edit#slide=id.g254b4b6a772_0_193
 
--빅북 컴퓨팅 페다고지  https://helloworld.raspberrypi.org/books/big_book_of_pedagogy
+4. 빅북 컴퓨팅 페다고지  https://helloworld.raspberrypi.org/books/big_book_of_pedagogy
 
--라즈베리파이 커리 https://www.raspberrypi.org/curriculum/
+5. 라즈베리파이 커리 https://www.raspberrypi.org/curriculum/
 
 - 논문 https://www.researchgate.net/publication/322895502_Abstraction_in_action_K-5_teachers'_uses_of_levels_of_abstraction_particularly_the_design_level_in_teaching_programming
 
--소셜세션 커리큘럼 https://padlet.com/scratchprograms/getting-creative-across-the-curriculum-social-session-iuivoxqjlf9248f5
+6. 소셜세션 커리큘럼 https://padlet.com/scratchprograms/getting-creative-across-the-curriculum-social-session-iuivoxqjlf9248f5
+ - SEC  session  ************https://padlet.com/scratchprograms/meet-the-sec-social-session-d7y9bwamqa0i5x4y
 
--SEC  session  ************https://padlet.com/scratchprograms/meet-the-sec-social-session-d7y9bwamqa0i5x4y
+7. Ceibal   https://pensamientocomputacional.ceibal.edu.uy/
 
--Ceibal   https://pensamientocomputacional.ceibal.edu.uy/
+8. PBS 프로그램 (매우 좋음)  https://pbskids.org/learn/scratchjr/
 
--PBS 프로그램 (매우 좋음)  https://pbskids.org/learn/scratchjr/
+9. 스크래치 주니어 소스  https://drive.google.com/drive/folders/1oz4z2umzOTbotO1ntqMUVKfaqadu46SN
 
--스크래치 주니어 소스  https://drive.google.com/drive/folders/1oz4z2umzOTbotO1ntqMUVKfaqadu46SN
-
--유니버셜 디자인 컴퓨팅 교육 https://udl4cs.education.ufl.edu/
+10. 유니버셜 디자인 컴퓨팅 교육 https://udl4cs.education.ufl.edu/
